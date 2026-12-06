@@ -1,0 +1,29 @@
+# Hasil kompilasi
+*.exe
+*.o
+*.obj
+*.out
+*.pdb
+*.ilk
+kode/sipus
+kode/uji
+kode/sipus_asan
+kode/uji_asan
+
+# Berkas sementara pengujian dan program
+kode/uji_*.txt
+uji_*.txt
+.cek_tulis
+data/.cek_tulis
+
+# Berkas sistem/editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.vscode/ipch/
+.vscode/*.log
+
+# Dokumen Word yang sedang terbuka
+~$*.docx
