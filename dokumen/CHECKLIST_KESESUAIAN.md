@@ -40,19 +40,19 @@ Status: **(1)** SELESAI DAN TERVERIFIKASI · **(2)** SELESAI, BELUM TERVERIFIKAS
 | 16 | Validasi seluruh masukan | `main.cpp` | sesi: "abc", kosong, 15, 31/02, `|`, EOF | (1) | |
 | 17 | Minimal 3 berkas (sipus.h, modul, main.cpp) | 8 berkas | — | (1) | |
 | 18 | Kompilasi tanpa error/warning `-Wall` | — | `bukti/kompilasi.txt` (juga `-Wextra -Wpedantic`) | (1) | Diuji g++ 13.3 Linux |
-| 19 | Kompilasi di MinGW Windows (VS Code) | `.vscode/` | — | (4) | Jalankan `Ctrl+Shift+B` di laptop kalian (GCC 15.2) |
+| 19 | Kompilasi di MinGW Windows (VS Code) | `.vscode/` | `bukti/hasil_uji.png`, `bukti/screenshot/` | (1) | MinGW GCC 15.2, 2 dan 6 Des 2026 |
 | 20 | uji.cpp ≥ 15 kasus, semua LULUS | 92 kasus | `bukti/hasil_uji.txt`, `.png` | (1) | |
-| 21 | Bukti ASan/Valgrind: uji + sesi seluruh menu | — | `bukti/asan_*.txt`, `valgrind_*.txt`, `.png` | (1) | Dijalankan di Linux |
-| 22 | Tangkapan layar hasil uji | `bukti/hasil_uji.png` | rendering keluaran asli | (2) | Disarankan juga screenshot asli dari laptop kalian |
+| 21 | Bukti ASan/Valgrind: uji + sesi seluruh menu | — | `bukti/asan_*.txt`, `valgrind_*.txt`, `.png` | (1) | Dijalankan di Linux; ASan `uji` diulang di Ubuntu WSL laptop kelompok 06-12-2026 (`asan_wsl_*.png`) |
+| 22 | Tangkapan layar hasil uji dan program | `bukti/hasil_uji.png`, `bukti/screenshot/01–12` | screenshot asli Windows | (1) | 92 lulus, kode keluar 0 |
 | 23 | README.txt (nama, NIM, kompilasi, cara jalan) | `kode/README.txt` | — | (1) | Plus `README.md` |
 | 24 | Laporan ≤ 15 halaman, sistematika 1–6, link GitHub, nama & NIM | `Laporan-Kelompok06.pdf/.docx` | 15 halaman (pdfinfo) | (2) | Lihat no. 25–26 |
-| 25 | Refleksi masing-masing anggota | Laporan 5.3–5.4 | — | (4) | Wajib diisi sendiri |
+| 25 | Refleksi masing-masing anggota | Laporan 5.3–5.4 | — | (2) | Draf dibantu AI; pastikan sesuai pengalaman masing-masing |
 | 26 | Kontribusi aktual di laporan | Laporan 5.2 | — | (4) | Isi setelah commit |
 | 27 | Diagram struktur data | Laporan Gambar 2.1, 2.2 | sesuai kode final | (1) | |
 | 28 | Analisis call stack | Laporan 3.5, Tabel 3.2, Gambar 3.1 | dari keluaran `binarySearchKodeJejak` | (1) | |
 | 29 | Pembagian tugas A/B | Laporan Tabel 5.1, README | — | (1) | Pembagian tanggung jawab, bukan klaim kerja |
 | 30 | Riwayat commit/logbook | `riwayat_commit.txt` | git log asli (1 commit) | (4) | Kedua anggota perlu commit; bernilai 10 poin individu |
-| 31 | Pencantuman penggunaan AI | Laporan 5.5, README.md | — | (4) | Lengkapi alat lain yang dipakai |
+| 31 | Pencantuman penggunaan AI | Laporan 5.5, README.md | — | (1) | Hanya Claude |
 | 32 | Format ZIP `TB-PSD-Kelompok06.zip` | arsip | daftar isi ZIP | (2) | Tambahkan tautan video sebelum kirim |
 | 33 | Tautan GitHub | README, laporan | — | (4) | Pastikan repositori dapat diakses dosen setelah push |
 | 34 | Video demo 5–7 menit F1–F8 + validasi gagal | `tautan_video.txt` | — | **(5)** | **VIDEO DEMONSTRASI — DIKERJAKAN SENDIRI OLEH MAHASISWA** |
