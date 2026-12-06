@@ -1,7 +1,41 @@
 {
-    // Use IntelliSense to learn about possible attributes.
-    // Hover to view descriptions of existing attributes.
-    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    // Konfigurasi Run and Debug (F5 / Ctrl+F5) SiPus Kelompok 06.
+    // Program dijalankan di jendela konsol terpisah agar cin dapat dipakai.
     "version": "0.2.0",
-    "configurations": []
+    "configurations": [
+        {
+            "name": "SiPus: Program Utama",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/kode/sipus.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}",
+            "environment": [],
+            "externalConsole": true,
+            "MIMode": "gdb",
+            "miDebuggerPath": "gdb",
+            "preLaunchTask": "Build SiPus",
+            "setupCommands": [
+                { "description": "Pretty printing gdb", "text": "-enable-pretty-printing", "ignoreFailures": true }
+            ]
+        },
+        {
+            "name": "SiPus: Pengujian (uji.cpp)",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/kode/uji.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}/kode",
+            "environment": [],
+            "externalConsole": true,
+            "MIMode": "gdb",
+            "miDebuggerPath": "gdb",
+            "preLaunchTask": "Build Uji",
+            "setupCommands": [
+                { "description": "Pretty printing gdb", "text": "-enable-pretty-printing", "ignoreFailures": true }
+            ]
+        }
+    ]
 }
