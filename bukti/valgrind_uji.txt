@@ -1,12 +1,14 @@
+$ g++ -std=c++17 -Wall -g uji.cpp buku.cpp anggota.cpp transaksi.cpp laporan.cpp penyimpanan.cpp -o uji
+$ valgrind --leak-check=full --show-leak-kinds=all ./uji
 Memcheck, a memory error detector
 Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
 Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
-Command: ./uji
+Command: ../uji
 
 
 HEAP SUMMARY:
     in use at exit: 0 bytes in 0 blocks
-  total heap usage: 42 allocs, 42 frees, 83,100 bytes allocated
+  total heap usage: 284 allocs, 284 frees, 249,722 bytes allocated
 
 All heap blocks were freed -- no leaks are possible
 

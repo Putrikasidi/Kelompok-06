@@ -1,0 +1,5 @@
+# SiPus buku: kode|judul|penulis|kategori|tahun|stok|totalDipinjam
+BK-001|Dasar Pemrograman C++|Abdul Kadir|0|2022|2|2
+BK-002|Sistem Basis Data|Fathansyah|1|2018|2|1
+BK-003|Jaringan Komputer|Andrew S. Tanenbaum|2|2011|1|1
+BK-004|Matematika Diskrit|Rinaldi Munir|3|2016|1|0

@@ -1,0 +1,5 @@
+# SiPus transaksi: nomor|idAnggota|kodeBuku|kategori|hariPinjam|bulanPinjam|tahunPinjam|hariKembali|bulanKembali|tahunKembali|selesai|denda
+1|AG-001|BK-001|0|5|10|2026|10|10|2026|1|0
+2|AG-002|BK-002|1|12|10|2026|25|10|2026|1|6000
+3|AG-003|BK-001|0|3|11|2026|0|0|0|0|0
+4|AG-001|BK-003|2|20|11|2026|0|0|0|0|0

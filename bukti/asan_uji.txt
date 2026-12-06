@@ -1,0 +1,110 @@
+$ g++ -std=c++17 -Wall -g -fsanitize=address -fno-omit-frame-pointer uji.cpp buku.cpp anggota.cpp transaksi.cpp laporan.cpp penyimpanan.cpp -o uji_asan
+$ ./uji_asan
+--- F1: Kelola Buku ---
+[LULUS] U01 inisialisasi buku: kosong, kapasitas 2
+[LULUS] U02 tambah buku BK-002
+[LULUS] U03 tambah buku ke-3 saat array penuh
+[LULUS] U04 array buku membesar (kapasitas 2 -> 4)
+[LULUS] U05 data lama utuh setelah pembesaran
+[LULUS] U06 kode buku ganda ditolak
+[LULUS] U07 format kode selain BK-xxx ditolak
+[LULUS] U08 judul kosong/kategori/stok/tahun salah ditolak
+[LULUS] U09 cariKode: ditemukan dan nullptr bila tidak ada
+[LULUS] U10 ubah stok melalui pointer cariKode
+[LULUS] U11 ubah data buku BK-001 (kode tetap)
+[LULUS] U12 ubah dengan judul kosong ditolak, data tidak berubah
+[LULUS] U13 ubah buku yang tidak ada ditolak
+[LULUS] U14 hapus BK-002, elemen sesudahnya bergeser
+[LULUS] U15 hapus buku yang tidak ada ditolak
+[LULUS] U16 pembesaran berulang (4 -> 8 -> 16) tanpa kehilangan data
+[LULUS] U17 memori buku dibebaskan
+--- F2: Kelola Anggota ---
+[LULUS] U18 tambah anggota AG-001
+[LULUS] U19 array anggota membesar tanpa kehilangan data
+[LULUS] U20 ID anggota ganda ditolak
+[LULUS] U21 format ID/nama/prodi/sedangPinjam salah ditolak
+[LULUS] U22 ubah data anggota AG-002 (ID tetap)
+[LULUS] U23 ubah anggota yang tidak ada ditolak
+[LULUS] U24 indeksAnggota lewat referensi konstan
+[LULUS] U25 memori anggota dibebaskan
+--- F3: Peminjaman Buku ---
+[LULUS] U26 inisialisasi daftar transaksi kosong
+[LULUS] U27 peminjaman berhasil dan transaksi tercatat
+[LULUS] U28 stok buku berkurang dan totalDipinjam bertambah
+[LULUS] U29 jumlah pinjaman anggota bertambah
+[LULUS] U30 anggota tidak terdaftar ditolak, data tidak berubah
+[LULUS] U31 buku tidak terdaftar ditolak
+[LULUS] U32 stok 0 ditolak
+[LULUS] U33 tanggal pinjam tidak valid ditolak
+[LULUS] U34 array transaksi membesar (2 -> 4), data lama utuh
+[LULUS] U35 peminjaman buku ke-4 ditolak (batas 3 buku)
+[LULUS] U36 nomor transaksi unik dan berurutan
+[LULUS] U37 buku yang sedang dipinjam tidak boleh dihapus
+--- F4: Pengembalian Buku ---
+[LULUS] U38 kembali sebelum jatuh tempo: denda 0, status selesai
+[LULUS] U39 stok pulih dan pinjaman anggota berkurang
+[LULUS] U40 pengembalian ganda ditolak, data tidak berubah
+[LULUS] U41 kembali tepat waktu (hari ke-7): denda 0
+[LULUS] U42 kembali terlambat 3 hari: denda Rp3000
+[LULUS] U43 hitungDenda lewat parameter keluaran (19 hari -> 12000)
+[LULUS] U44 tanggal kembali sebelum pinjam / tidak valid ditolak
+[LULUS] U45 nomor transaksi tidak ada ditolak
+[LULUS] U46 pergantian bulan (28/01 + 7 = 04/02)
+[LULUS] U47 pergantian tahun (28/12/2026 + 7 = 04/01/2027)
+[LULUS] U48 tahun kabisat (29 Februari 2024 sah, 2026 tidak)
+[LULUS] U49 denda melewati 29 Februari 2024 (9 hari -> Rp2000)
+[LULUS] U50 selisihHari negatif dan 365/366 hari setahun
+--- F5: Pencarian Buku ---
+[LULUS] U51 cari potongan judul "data"
+[LULUS] U52 pencarian judul tidak peka huruf besar/kecil
+[LULUS] U53 judul tidak ditemukan / kata kosong -> 0 hasil
+[LULUS] U54 binary search rekursif berhasil (awal, tengah, akhir)
+[LULUS] U55 binary search kode tidak ada -> -1
+[LULUS] U56 pencarian pada array kosong aman
+--- F6: Pengurutan Buku ---
+[LULUS] U57 urutkan kode menaik
+[LULUS] U58 urutkan judul A-Z tanpa peka kapital (seri -> kode)
+[LULUS] U59 urutkan jumlah dipinjam menurun (seri -> kode)
+[LULUS] U60 seluruh atribut record ikut berpindah (record utuh)
+[LULUS] U61 tukarBuku menukar seluruh atribut
+[LULUS] U62 pengurutan array kosong dan satu elemen aman
+--- F7: Laporan Rekap ---
+[LULUS] U63 rekap tanpa transaksi: total 0, tidak ada terpopuler
+[LULUS] U64 rekap per kategori x bulan (filter tahun 2026)
+[LULUS] U65 total baris (per kategori)
+[LULUS] U66 total kolom (per bulan)
+[LULUS] U67 total keseluruhan dan kategori terpopuler (Pemrograman)
+[LULUS] U68 tahun berbeda tidak tercampur saat difilter
+[LULUS] U69 rekap historis tetap benar setelah buku diubah/dihapus
+[LULUS] U70 kategori terpopuler seri -> indeks pertama
+--- F8: Total Denda dan Riwayat ---
+[LULUS] U71 total denda rekursif seluruh transaksi = Rp3000
+[LULUS] U72 total denda rekursif pada array manual
+[LULUS] U73 total denda array kosong = 0 (base case)
+[LULUS] U74 jumlah riwayat transaksi anggota (rekursif)
+[LULUS] U75 anggota tanpa transaksi / array kosong -> 0
+[LULUS] U76 tampilRiwayatRekursif menampilkan transaksi milik anggota
+--- Fitur Tambahan: Penyimpanan Berkas ---
+[LULUS] U77 simpan data ke tiga berkas teks
+[LULUS] U78 muat data: jumlah record sama dan tidak ada baris rusak
+[LULUS] U79 seluruh atribut buku dan transaksi sama setelah dimuat
+[LULUS] U80 teks berspasi tersimpan; karakter '|' diganti spasi
+[LULUS] U81 stok dan jumlah pinjaman konsisten setelah dimuat
+[LULUS] U82 nomor transaksi tetap unik setelah dimuat ulang
+[LULUS] U83 berkas tidak ditemukan -> mulai kosong tanpa error
+[LULUS] U84 baris berkas rusak dilewati (8 baris), data sah tetap dimuat
+[LULUS] U85 sedangPinjam dihitung ulang dari transaksi aktif
+[LULUS] U86 berkas uji dibersihkan (data pengguna tidak tersentuh)
+--- Pengujian Memori ---
+[LULUS] U87 kapasitas awal array maksimal 4
+[LULUS] U88 inisialisasi dengan kapasitas 0 dikoreksi menjadi 1
+[LULUS] U89 perbesar berulang 1 -> 2 -> 4
+[LULUS] U90 40 penambahan: n tidak pernah melebihi kapasitas
+[LULUS] U91 seluruh array dibebaskan dan pointer menjadi nullptr
+[LULUS] U92 bebaskan dua kali tidak double free
+
+92 lulus, 0 gagal dari 92 kasus uji
+(kode keluar 0)
+
+=== Keluaran stderr AddressSanitizer (LeakSanitizer aktif, detect_leaks=1) ===
+(kosong - tidak ada laporan kesalahan memori maupun kebocoran)

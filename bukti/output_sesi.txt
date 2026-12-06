@@ -1,11 +1,35 @@
+==================================================
+          SISTEM PEMINJAMAN PERPUSTAKAAN
+                      SiPus
+                   KELOMPOK 06
+==================================================
+Pemrograman dan Struktur Data - Teknologi Informasi
+Fakultas Teknik, Universitas Udayana - 2026
+A: Ni Nyoman Giri Putri Kasidi Amurwa Bumi (260530911150)
+B: Kadek Puspa Sari Nitisara Swarananda   (260530911033)
+==================================================
+Folder data: data/
+>> Data dimuat: 4 buku, 3 anggota, 4 transaksi.
 
-===== SiPus: Perpustakaan Mini =====
+==================================================
+           SISTEM PEMINJAMAN PERPUSTAKAAN
+                       SiPus
+==================================================
 1. Kelola Buku
 2. Kelola Anggota
-3. Tampilkan Daftar Buku
-4. Tampilkan Daftar Anggota
+3. Daftar dan Urutkan Buku
+4. Pinjam Buku
+5. Kembalikan Buku
+6. Cari Buku
+7. Laporan Bulanan
+8. Total Denda dan Riwayat Transaksi
+9. Informasi Kelompok
 0. Keluar
-Pilihan: 
+==================================================
+Masukkan pilihan:   [!] Masukkan bilangan bulat 0 s.d. 9.
+Masukkan pilihan:   [!] Masukkan bilangan bulat 0 s.d. 9.
+Masukkan pilihan:   [!] Masukkan bilangan bulat 0 s.d. 9.
+Masukkan pilihan: 
 ----- Kelola Buku -----
 1. Tambah Buku
 2. Ubah Buku
@@ -13,9 +37,15 @@ Pilihan:
 4. Tampilkan Buku
 0. Kembali
 Pilihan: 
--- Tambah Buku --
-Kode buku (BK-xxx) : Judul              : Penulis            :   Kategori: 1=Pemrograman 2=Basis Data 3=Jaringan 4=Matematika 5=Umum
-Kategori (1-5)     : Tahun terbit       : Stok               : >> Berhasil: buku BK-001 ditambahkan. (n=1, kapasitas=4)
+DAFTAR BUKU (4 data, kapasitas 4)
+-----------------------------------------------------------------------------
+No  Kode    Judul                Penulis        Kategori    Tahun Stok Pinjam
+-----------------------------------------------------------------------------
+1   BK-001  Dasar Pemrograman .. Abdul Kadir    Pemrograman  2022    2      2
+2   BK-002  Sistem Basis Data    Fathansyah     Basis Data   2018    2      1
+3   BK-003  Jaringan Komputer    Andrew S. Ta.. Jaringan     2011    1      1
+4   BK-004  Matematika Diskrit   Rinaldi Munir  Matematika   2016    1      0
+-----------------------------------------------------------------------------
 
 ----- Kelola Buku -----
 1. Tambah Buku
@@ -25,41 +55,14 @@ Kategori (1-5)     : Tahun terbit       : Stok               : >> Berhasil: buku
 0. Kembali
 Pilihan: 
 -- Tambah Buku --
-Kode buku (BK-xxx) : Judul              : Penulis            :   Kategori: 1=Pemrograman 2=Basis Data 3=Jaringan 4=Matematika 5=Umum
-Kategori (1-5)     : Tahun terbit       : Stok               : >> Berhasil: buku BK-002 ditambahkan. (n=2, kapasitas=4)
-
------ Kelola Buku -----
-1. Tambah Buku
-2. Ubah Buku
-3. Hapus Buku
-4. Tampilkan Buku
-0. Kembali
-Pilihan: 
--- Tambah Buku --
-Kode buku (BK-xxx) : Judul              : Penulis            :   Kategori: 1=Pemrograman 2=Basis Data 3=Jaringan 4=Matematika 5=Umum
-Kategori (1-5)     : Tahun terbit       : Stok               : >> Berhasil: buku BK-003 ditambahkan. (n=3, kapasitas=4)
-
------ Kelola Buku -----
-1. Tambah Buku
-2. Ubah Buku
-3. Hapus Buku
-4. Tampilkan Buku
-0. Kembali
-Pilihan: 
--- Tambah Buku --
-Kode buku (BK-xxx) : Judul              : Penulis            :   Kategori: 1=Pemrograman 2=Basis Data 3=Jaringan 4=Matematika 5=Umum
-Kategori (1-5)     : Tahun terbit       : Stok               : >> Berhasil: buku BK-004 ditambahkan. (n=4, kapasitas=4)
-
------ Kelola Buku -----
-1. Tambah Buku
-2. Ubah Buku
-3. Hapus Buku
-4. Tampilkan Buku
-0. Kembali
-Pilihan: 
--- Tambah Buku --
-Kode buku (BK-xxx) : Judul              : Penulis            :   Kategori: 1=Pemrograman 2=Basis Data 3=Jaringan 4=Matematika 5=Umum
-Kategori (1-5)     : Tahun terbit       : Stok               : >> Berhasil: buku BK-005 ditambahkan. (n=5, kapasitas=8)
+Kode buku (BK-xxx) :   [!] Format salah. Contoh yang benar: BK-001.
+Kode buku (BK-xxx) : Judul              :   [!] Masukan tidak boleh kosong.
+Judul              : Penulis            :   [!] Karakter '|' tidak boleh digunakan.
+Penulis            :   Kategori: 1=Pemrograman 2=Basis Data 3=Jaringan 4=Matematika 5=Umum
+Kategori (1-5)     :   [!] Masukkan bilangan bulat 1 s.d. 5.
+Kategori (1-5)     : Tahun terbit       :   [!] Masukkan bilangan bulat 1500 s.d. 2026.
+Tahun terbit       : Stok               :   [!] Masukkan bilangan bulat 0 s.d. 9999.
+Stok               : >> Berhasil: buku BK-005 ditambahkan. (n=5, kapasitas=8)
 
 ----- Kelola Buku -----
 1. Tambah Buku
@@ -78,46 +81,10 @@ Kode buku (BK-xxx) : >> Gagal: kode BK-001 sudah terdaftar.
 4. Tampilkan Buku
 0. Kembali
 Pilihan: 
--- Tambah Buku --
-Kode buku (BK-xxx) :   [!] Format salah. Contoh yang benar: BK-001.
-Kode buku (BK-xxx) : Judul              : Penulis            :   Kategori: 1=Pemrograman 2=Basis Data 3=Jaringan 4=Matematika 5=Umum
-Kategori (1-5)     :   [!] Masukkan bilangan bulat 1 s.d. 5.
-Kategori (1-5)     :   [!] Masukkan bilangan bulat 1 s.d. 5.
-Kategori (1-5)     :   [!] Masukkan bilangan bulat 1 s.d. 5.
-Kategori (1-5)     : Tahun terbit       :   [!] Masukkan bilangan bulat 1500 s.d. 2026.
-Tahun terbit       : Stok               :   [!] Masukkan bilangan bulat 0 s.d. 9999.
-Stok               : >> Berhasil: buku BK-006 ditambahkan. (n=6, kapasitas=8)
-
------ Kelola Buku -----
-1. Tambah Buku
-2. Ubah Buku
-3. Hapus Buku
-4. Tampilkan Buku
-0. Kembali
-Pilihan: 
-DAFTAR BUKU (6 data, kapasitas 8)
------------------------------------------------------------------------------
-No  Kode    Judul                Penulis        Kategori    Tahun Stok Pinjam
------------------------------------------------------------------------------
-1   BK-001  Pemrograman C++ Da.. Abdul Kadir    Pemrograman  2021    3      0
-2   BK-002  Struktur Data dan .. Rinaldi Munir  Pemrograman  2020    2      0
-3   BK-003  Sistem Basis Data    Fathansyah     Basis Data   2018    4      0
-4   BK-004  Jaringan Komputer    Andrew S. Ta.. Jaringan     2011    1      0
-5   BK-005  Matematika Diskrit   Rinaldi Munir  Matematika   2016    5      0
-6   BK-006  Kalkulus             Purcell        Matematika   2016    2      0
------------------------------------------------------------------------------
-
------ Kelola Buku -----
-1. Tambah Buku
-2. Ubah Buku
-3. Hapus Buku
-4. Tampilkan Buku
-0. Kembali
-Pilihan: 
 -- Ubah Buku --
 Kode buku (BK-xxx) : (Tekan Enter untuk mempertahankan nilai lama)
-Judul [Jaringan Komputer]: Penulis [Andrew S. Tanenbaum]:   Kategori: 1=Pemrograman 2=Basis Data 3=Jaringan 4=Matematika 5=Umum
-Kategori (1-5) [3]: Tahun terbit [2011]: Stok [1]: >> Berhasil: data buku BK-004 diperbarui.
+Judul [Matematika Diskrit]: Penulis [Rinaldi Munir]:   Kategori: 1=Pemrograman 2=Basis Data 3=Jaringan 4=Matematika 5=Umum
+Kategori (1-5) [4]: Tahun terbit [2016]: Stok [1]: >> Berhasil: data buku BK-004 diperbarui.
 
 ----- Kelola Buku -----
 1. Tambah Buku
@@ -127,7 +94,18 @@ Kategori (1-5) [3]: Tahun terbit [2011]: Stok [1]: >> Berhasil: data buku BK-004
 0. Kembali
 Pilihan: 
 -- Hapus Buku --
-Kode buku (BK-xxx) : Buku: Sistem Basis Data (Fathansyah)
+Kode buku (BK-xxx) : >> Ditolak: buku BK-001 sedang dipinjam (1 transaksi aktif). Buku yang masih dipinjam tidak boleh dihapus.
+
+----- Kelola Buku -----
+1. Tambah Buku
+2. Ubah Buku
+3. Hapus Buku
+4. Tampilkan Buku
+0. Kembali
+Pilihan: 
+-- Hapus Buku --
+Kode buku (BK-xxx) : Buku: Matematika Diskrit (Rinaldi Munir)
+Yakin menghapus? (y/t):   [!] Jawab dengan y atau t.
 Yakin menghapus? (y/t): >> Penghapusan dibatalkan.
 
 ----- Kelola Buku -----
@@ -137,79 +115,22 @@ Yakin menghapus? (y/t): >> Penghapusan dibatalkan.
 4. Tampilkan Buku
 0. Kembali
 Pilihan: 
--- Hapus Buku --
-Kode buku (BK-xxx) : Buku: Sistem Basis Data (Fathansyah)
-Yakin menghapus? (y/t): >> Berhasil: buku BK-003 dihapus.
-
------ Kelola Buku -----
-1. Tambah Buku
-2. Ubah Buku
-3. Hapus Buku
-4. Tampilkan Buku
-0. Kembali
-Pilihan: 
--- Hapus Buku --
-Kode buku (BK-xxx) : >> Gagal: buku BK-099 tidak ditemukan.
-
------ Kelola Buku -----
-1. Tambah Buku
-2. Ubah Buku
-3. Hapus Buku
-4. Tampilkan Buku
-0. Kembali
-Pilihan: 
-DAFTAR BUKU (5 data, kapasitas 8)
------------------------------------------------------------------------------
-No  Kode    Judul                Penulis        Kategori    Tahun Stok Pinjam
------------------------------------------------------------------------------
-1   BK-001  Pemrograman C++ Da.. Abdul Kadir    Pemrograman  2021    3      0
-2   BK-002  Struktur Data dan .. Rinaldi Munir  Pemrograman  2020    2      0
-3   BK-004  Jaringan Komputer    Andrew Tanen.. Umum         2011    3      0
-4   BK-005  Matematika Diskrit   Rinaldi Munir  Matematika   2016    5      0
-5   BK-006  Kalkulus             Purcell        Matematika   2016    2      0
------------------------------------------------------------------------------
-
------ Kelola Buku -----
-1. Tambah Buku
-2. Ubah Buku
-3. Hapus Buku
-4. Tampilkan Buku
-0. Kembali
-Pilihan: 
-===== SiPus: Perpustakaan Mini =====
+==================================================
+           SISTEM PEMINJAMAN PERPUSTAKAAN
+                       SiPus
+==================================================
 1. Kelola Buku
 2. Kelola Anggota
-3. Tampilkan Daftar Buku
-4. Tampilkan Daftar Anggota
+3. Daftar dan Urutkan Buku
+4. Pinjam Buku
+5. Kembalikan Buku
+6. Cari Buku
+7. Laporan Bulanan
+8. Total Denda dan Riwayat Transaksi
+9. Informasi Kelompok
 0. Keluar
-Pilihan: 
------ Kelola Anggota -----
-1. Tambah Anggota
-2. Ubah Anggota
-3. Tampilkan Anggota
-0. Kembali
-Pilihan: 
--- Tambah Anggota --
-ID anggota (AG-xxx): Nama               : Program studi      : >> Berhasil: anggota AG-001 ditambahkan. (n=1, kapasitas=4)
-
------ Kelola Anggota -----
-1. Tambah Anggota
-2. Ubah Anggota
-3. Tampilkan Anggota
-0. Kembali
-Pilihan: 
--- Tambah Anggota --
-ID anggota (AG-xxx): Nama               : Program studi      : >> Berhasil: anggota AG-002 ditambahkan. (n=2, kapasitas=4)
-
------ Kelola Anggota -----
-1. Tambah Anggota
-2. Ubah Anggota
-3. Tampilkan Anggota
-0. Kembali
-Pilihan: 
--- Tambah Anggota --
-ID anggota (AG-xxx): Nama               : Program studi      : >> Berhasil: anggota AG-003 ditambahkan. (n=3, kapasitas=4)
-
+==================================================
+Masukkan pilihan: 
 ----- Kelola Anggota -----
 1. Tambah Anggota
 2. Ubah Anggota
@@ -235,18 +156,8 @@ ID anggota (AG-xxx): Nama               : Program studi      : >> Berhasil: angg
 0. Kembali
 Pilihan: 
 -- Tambah Anggota --
-ID anggota (AG-xxx): >> Gagal: ID AG-002 sudah terdaftar.
-
------ Kelola Anggota -----
-1. Tambah Anggota
-2. Ubah Anggota
-3. Tampilkan Anggota
-0. Kembali
-Pilihan: 
--- Tambah Anggota --
 ID anggota (AG-xxx):   [!] Format salah. Contoh yang benar: AG-001.
-ID anggota (AG-xxx): Nama               :   [!] Masukan tidak boleh kosong.
-Nama               : Program studi      : >> Berhasil: anggota AG-006 ditambahkan. (n=6, kapasitas=8)
+ID anggota (AG-xxx): >> Gagal: ID AG-001 sudah terdaftar.
 
 ----- Kelola Anggota -----
 1. Tambah Anggota
@@ -256,7 +167,7 @@ Nama               : Program studi      : >> Berhasil: anggota AG-006 ditambahka
 Pilihan: 
 -- Ubah Anggota --
 ID anggota (AG-xxx): (Tekan Enter untuk mempertahankan nilai lama)
-Nama [I Made Wirawan]: Program studi [Teknik Elektro]: >> Berhasil: data anggota AG-003 diperbarui.
+Nama [Putu Sinta Dewi]: Program studi [Teknik Elektro]: >> Berhasil: data anggota AG-002 diperbarui.
 
 ----- Kelola Anggota -----
 1. Tambah Anggota
@@ -264,16 +175,15 @@ Nama [I Made Wirawan]: Program studi [Teknik Elektro]: >> Berhasil: data anggota
 3. Tampilkan Anggota
 0. Kembali
 Pilihan: 
-DAFTAR ANGGOTA (6 data, kapasitas 8)
+DAFTAR ANGGOTA (5 data, kapasitas 8)
 -----------------------------------------------------------------------------
 No  ID      Nama                           Program Studi               Pinjam
 -----------------------------------------------------------------------------
-1   AG-001  Ni Nyoman Giri Putri Kasidi .. Teknologi Informasi              0
-2   AG-002  Kadek Puspa Sari Nitisara Sw.. Teknologi Informasi              0
-3   AG-003  I Made Wirawan Putra           Teknik Elektro                   0
-4   AG-004  Luh Ayu Saraswati              Teknik Sipil                     0
-5   AG-005  Komang Adi Putra               Arsitektur                       0
-6   AG-006  Putu Eka                       Teknik Mesin                     0
+1   AG-001  Made Arya Wiguna               Teknologi Informasi              1
+2   AG-002  Putu Sinta Dewi                Teknik Komputer                  0
+3   AG-003  Komang Adi Saputra             Teknik Sipil                     1
+4   AG-004  Wayan Darma                    Teknologi Informasi              0
+5   AG-005  Ketut Sari                     Arsitektur                       0
 -----------------------------------------------------------------------------
 
 ----- Kelola Anggota -----
@@ -282,49 +192,742 @@ No  ID      Nama                           Program Studi               Pinjam
 3. Tampilkan Anggota
 0. Kembali
 Pilihan: 
-===== SiPus: Perpustakaan Mini =====
+==================================================
+           SISTEM PEMINJAMAN PERPUSTAKAAN
+                       SiPus
+==================================================
 1. Kelola Buku
 2. Kelola Anggota
-3. Tampilkan Daftar Buku
-4. Tampilkan Daftar Anggota
+3. Daftar dan Urutkan Buku
+4. Pinjam Buku
+5. Kembalikan Buku
+6. Cari Buku
+7. Laporan Bulanan
+8. Total Denda dan Riwayat Transaksi
+9. Informasi Kelompok
 0. Keluar
+==================================================
+Masukkan pilihan: 
+----- Daftar dan Urutkan Buku -----
+1. Tampilkan Buku (urutan saat ini)
+2. Urutkan berdasarkan Kode (menaik)
+3. Urutkan berdasarkan Judul (A-Z)
+4. Urutkan berdasarkan Jumlah Dipinjam (terbanyak)
+0. Kembali
 Pilihan: 
 DAFTAR BUKU (5 data, kapasitas 8)
 -----------------------------------------------------------------------------
 No  Kode    Judul                Penulis        Kategori    Tahun Stok Pinjam
 -----------------------------------------------------------------------------
-1   BK-001  Pemrograman C++ Da.. Abdul Kadir    Pemrograman  2021    3      0
-2   BK-002  Struktur Data dan .. Rinaldi Munir  Pemrograman  2020    2      0
-3   BK-004  Jaringan Komputer    Andrew Tanen.. Umum         2011    3      0
-4   BK-005  Matematika Diskrit   Rinaldi Munir  Matematika   2016    5      0
-5   BK-006  Kalkulus             Purcell        Matematika   2016    2      0
+1   BK-001  Dasar Pemrograman .. Abdul Kadir    Pemrograman  2022    2      2
+2   BK-002  Sistem Basis Data    Fathansyah     Basis Data   2018    2      1
+3   BK-003  Jaringan Komputer    Andrew S. Ta.. Jaringan     2011    1      1
+4   BK-004  Matematika Diskrit   Rinaldi Munir  Matematika   2016    3      0
+5   BK-005  Algoritma dan Stru.. Rinaldi Munir  Pemrograman  2020    2      0
 -----------------------------------------------------------------------------
 
-===== SiPus: Perpustakaan Mini =====
-1. Kelola Buku
-2. Kelola Anggota
-3. Tampilkan Daftar Buku
-4. Tampilkan Daftar Anggota
-0. Keluar
-Pilihan: 
-DAFTAR ANGGOTA (6 data, kapasitas 8)
+----- Daftar dan Urutkan Buku -----
+1. Tampilkan Buku (urutan saat ini)
+2. Urutkan berdasarkan Kode (menaik)
+3. Urutkan berdasarkan Judul (A-Z)
+4. Urutkan berdasarkan Jumlah Dipinjam (terbanyak)
+0. Kembali
+Pilihan: >> Buku diurutkan berdasarkan kode.
+
+DAFTAR BUKU (5 data, kapasitas 8)
 -----------------------------------------------------------------------------
-No  ID      Nama                           Program Studi               Pinjam
+No  Kode    Judul                Penulis        Kategori    Tahun Stok Pinjam
 -----------------------------------------------------------------------------
-1   AG-001  Ni Nyoman Giri Putri Kasidi .. Teknologi Informasi              0
-2   AG-002  Kadek Puspa Sari Nitisara Sw.. Teknologi Informasi              0
-3   AG-003  I Made Wirawan Putra           Teknik Elektro                   0
-4   AG-004  Luh Ayu Saraswati              Teknik Sipil                     0
-5   AG-005  Komang Adi Putra               Arsitektur                       0
-6   AG-006  Putu Eka                       Teknik Mesin                     0
+1   BK-001  Dasar Pemrograman .. Abdul Kadir    Pemrograman  2022    2      2
+2   BK-002  Sistem Basis Data    Fathansyah     Basis Data   2018    2      1
+3   BK-003  Jaringan Komputer    Andrew S. Ta.. Jaringan     2011    1      1
+4   BK-004  Matematika Diskrit   Rinaldi Munir  Matematika   2016    3      0
+5   BK-005  Algoritma dan Stru.. Rinaldi Munir  Pemrograman  2020    2      0
 -----------------------------------------------------------------------------
 
-===== SiPus: Perpustakaan Mini =====
+----- Daftar dan Urutkan Buku -----
+1. Tampilkan Buku (urutan saat ini)
+2. Urutkan berdasarkan Kode (menaik)
+3. Urutkan berdasarkan Judul (A-Z)
+4. Urutkan berdasarkan Jumlah Dipinjam (terbanyak)
+0. Kembali
+Pilihan: >> Buku diurutkan berdasarkan judul.
+
+DAFTAR BUKU (5 data, kapasitas 8)
+-----------------------------------------------------------------------------
+No  Kode    Judul                Penulis        Kategori    Tahun Stok Pinjam
+-----------------------------------------------------------------------------
+1   BK-005  Algoritma dan Stru.. Rinaldi Munir  Pemrograman  2020    2      0
+2   BK-001  Dasar Pemrograman .. Abdul Kadir    Pemrograman  2022    2      2
+3   BK-003  Jaringan Komputer    Andrew S. Ta.. Jaringan     2011    1      1
+4   BK-004  Matematika Diskrit   Rinaldi Munir  Matematika   2016    3      0
+5   BK-002  Sistem Basis Data    Fathansyah     Basis Data   2018    2      1
+-----------------------------------------------------------------------------
+
+----- Daftar dan Urutkan Buku -----
+1. Tampilkan Buku (urutan saat ini)
+2. Urutkan berdasarkan Kode (menaik)
+3. Urutkan berdasarkan Judul (A-Z)
+4. Urutkan berdasarkan Jumlah Dipinjam (terbanyak)
+0. Kembali
+Pilihan: >> Buku diurutkan berdasarkan jumlah dipinjam.
+
+DAFTAR BUKU (5 data, kapasitas 8)
+-----------------------------------------------------------------------------
+No  Kode    Judul                Penulis        Kategori    Tahun Stok Pinjam
+-----------------------------------------------------------------------------
+1   BK-001  Dasar Pemrograman .. Abdul Kadir    Pemrograman  2022    2      2
+2   BK-002  Sistem Basis Data    Fathansyah     Basis Data   2018    2      1
+3   BK-003  Jaringan Komputer    Andrew S. Ta.. Jaringan     2011    1      1
+4   BK-004  Matematika Diskrit   Rinaldi Munir  Matematika   2016    3      0
+5   BK-005  Algoritma dan Stru.. Rinaldi Munir  Pemrograman  2020    2      0
+-----------------------------------------------------------------------------
+
+----- Daftar dan Urutkan Buku -----
+1. Tampilkan Buku (urutan saat ini)
+2. Urutkan berdasarkan Kode (menaik)
+3. Urutkan berdasarkan Judul (A-Z)
+4. Urutkan berdasarkan Jumlah Dipinjam (terbanyak)
+0. Kembali
+Pilihan: 
+==================================================
+           SISTEM PEMINJAMAN PERPUSTAKAAN
+                       SiPus
+==================================================
 1. Kelola Buku
 2. Kelola Anggota
-3. Tampilkan Daftar Buku
-4. Tampilkan Daftar Anggota
+3. Daftar dan Urutkan Buku
+4. Pinjam Buku
+5. Kembalikan Buku
+6. Cari Buku
+7. Laporan Bulanan
+8. Total Denda dan Riwayat Transaksi
+9. Informasi Kelompok
 0. Keluar
-Pilihan:   [!] Masukkan bilangan bulat 0 s.d. 4.
+==================================================
+Masukkan pilihan: 
+-- Pinjam Buku (maksimal 3 buku, 7 hari) --
+ID anggota  (AG-xxx) : Kode buku   (BK-xxx) : Tanggal (hh bb tttt) : >> Berhasil. Nomor transaksi: 5
+>> Batas kembali: 08/12/2026 (7 hari)
+>> Sisa stok BK-002: 1, Made Arya Wiguna sedang meminjam 2/3 buku.
+
+==================================================
+           SISTEM PEMINJAMAN PERPUSTAKAAN
+                       SiPus
+==================================================
+1. Kelola Buku
+2. Kelola Anggota
+3. Daftar dan Urutkan Buku
+4. Pinjam Buku
+5. Kembalikan Buku
+6. Cari Buku
+7. Laporan Bulanan
+8. Total Denda dan Riwayat Transaksi
+9. Informasi Kelompok
+0. Keluar
+==================================================
+Masukkan pilihan: 
+-- Pinjam Buku (maksimal 3 buku, 7 hari) --
+ID anggota  (AG-xxx) : Kode buku   (BK-xxx) : Tanggal (hh bb tttt) : >> Berhasil. Nomor transaksi: 6
+>> Batas kembali: 09/12/2026 (7 hari)
+>> Sisa stok BK-004: 2, Made Arya Wiguna sedang meminjam 3/3 buku.
+
+==================================================
+           SISTEM PEMINJAMAN PERPUSTAKAAN
+                       SiPus
+==================================================
+1. Kelola Buku
+2. Kelola Anggota
+3. Daftar dan Urutkan Buku
+4. Pinjam Buku
+5. Kembalikan Buku
+6. Cari Buku
+7. Laporan Bulanan
+8. Total Denda dan Riwayat Transaksi
+9. Informasi Kelompok
+0. Keluar
+==================================================
+Masukkan pilihan: 
+-- Pinjam Buku (maksimal 3 buku, 7 hari) --
+ID anggota  (AG-xxx) : Kode buku   (BK-xxx) : Tanggal (hh bb tttt) : >> Ditolak: anggota AG-001 sudah meminjam 3 buku (batas maksimal).
+
+==================================================
+           SISTEM PEMINJAMAN PERPUSTAKAAN
+                       SiPus
+==================================================
+1. Kelola Buku
+2. Kelola Anggota
+3. Daftar dan Urutkan Buku
+4. Pinjam Buku
+5. Kembalikan Buku
+6. Cari Buku
+7. Laporan Bulanan
+8. Total Denda dan Riwayat Transaksi
+9. Informasi Kelompok
+0. Keluar
+==================================================
+Masukkan pilihan: 
+-- Pinjam Buku (maksimal 3 buku, 7 hari) --
+ID anggota  (AG-xxx) : Kode buku   (BK-xxx) : Tanggal (hh bb tttt) : >> Ditolak: anggota AG-009 tidak terdaftar.
+
+==================================================
+           SISTEM PEMINJAMAN PERPUSTAKAAN
+                       SiPus
+==================================================
+1. Kelola Buku
+2. Kelola Anggota
+3. Daftar dan Urutkan Buku
+4. Pinjam Buku
+5. Kembalikan Buku
+6. Cari Buku
+7. Laporan Bulanan
+8. Total Denda dan Riwayat Transaksi
+9. Informasi Kelompok
+0. Keluar
+==================================================
+Masukkan pilihan: 
+-- Pinjam Buku (maksimal 3 buku, 7 hari) --
+ID anggota  (AG-xxx) : Kode buku   (BK-xxx) : Tanggal (hh bb tttt) : >> Ditolak: buku BK-099 tidak terdaftar.
+
+==================================================
+           SISTEM PEMINJAMAN PERPUSTAKAAN
+                       SiPus
+==================================================
+1. Kelola Buku
+2. Kelola Anggota
+3. Daftar dan Urutkan Buku
+4. Pinjam Buku
+5. Kembalikan Buku
+6. Cari Buku
+7. Laporan Bulanan
+8. Total Denda dan Riwayat Transaksi
+9. Informasi Kelompok
+0. Keluar
+==================================================
+Masukkan pilihan: 
+-- Pinjam Buku (maksimal 3 buku, 7 hari) --
+ID anggota  (AG-xxx) : Kode buku   (BK-xxx) : Tanggal (hh bb tttt) :   [!] Tanggal tidak valid. Contoh: 3 11 2026 (tahun 2000-2100).
+Tanggal (hh bb tttt) : >> Berhasil. Nomor transaksi: 7
+>> Batas kembali: 07/12/2026 (7 hari)
+>> Sisa stok BK-003: 0, Putu Sinta Dewi sedang meminjam 1/3 buku.
+
+==================================================
+           SISTEM PEMINJAMAN PERPUSTAKAAN
+                       SiPus
+==================================================
+1. Kelola Buku
+2. Kelola Anggota
+3. Daftar dan Urutkan Buku
+4. Pinjam Buku
+5. Kembalikan Buku
+6. Cari Buku
+7. Laporan Bulanan
+8. Total Denda dan Riwayat Transaksi
+9. Informasi Kelompok
+0. Keluar
+==================================================
+Masukkan pilihan: 
+-- Pinjam Buku (maksimal 3 buku, 7 hari) --
+ID anggota  (AG-xxx) : Kode buku   (BK-xxx) : Tanggal (hh bb tttt) : >> Ditolak: stok buku BK-003 habis.
+
+==================================================
+           SISTEM PEMINJAMAN PERPUSTAKAAN
+                       SiPus
+==================================================
+1. Kelola Buku
+2. Kelola Anggota
+3. Daftar dan Urutkan Buku
+4. Pinjam Buku
+5. Kembalikan Buku
+6. Cari Buku
+7. Laporan Bulanan
+8. Total Denda dan Riwayat Transaksi
+9. Informasi Kelompok
+0. Keluar
+==================================================
+Masukkan pilihan: 
+-- Kembalikan Buku --
+
+TRANSAKSI AKTIF (kapasitas array 8)
+-------------------------------------------------------------------------------------------
+No.   ID Ang  Kode    Judul            Pinjam      Jatuh Tempo Kembali     Status     Denda
+-------------------------------------------------------------------------------------------
+3     AG-003  BK-001  Dasar Pemrogra.. 03/11/2026  10/11/2026  -           Aktif          0
+4     AG-001  BK-003  Jaringan Kompu.. 20/11/2026  27/11/2026  -           Aktif          0
+5     AG-001  BK-002  Sistem Basis D.. 01/12/2026  08/12/2026  -           Aktif          0
+6     AG-001  BK-004  Matematika Dis.. 02/12/2026  09/12/2026  -           Aktif          0
+7     AG-002  BK-003  Jaringan Kompu.. 30/11/2026  07/12/2026  -           Aktif          0
+-------------------------------------------------------------------------------------------
+>> 5 transaksi.
+Nomor transaksi      : Tanggal (hh bb tttt) : >> Berhasil. Buku BK-001 dikembalikan oleh AG-003.
+>> Tanggal pinjam  : 03/11/2026
+>> Jatuh tempo     : 10/11/2026
+>> Lama pinjam     : 22 hari
+>> Keterlambatan   : 15 hari
+>> Denda           : Rp15000
+
+==================================================
+           SISTEM PEMINJAMAN PERPUSTAKAAN
+                       SiPus
+==================================================
+1. Kelola Buku
+2. Kelola Anggota
+3. Daftar dan Urutkan Buku
+4. Pinjam Buku
+5. Kembalikan Buku
+6. Cari Buku
+7. Laporan Bulanan
+8. Total Denda dan Riwayat Transaksi
+9. Informasi Kelompok
+0. Keluar
+==================================================
+Masukkan pilihan: 
+-- Kembalikan Buku --
+
+TRANSAKSI AKTIF (kapasitas array 8)
+-------------------------------------------------------------------------------------------
+No.   ID Ang  Kode    Judul            Pinjam      Jatuh Tempo Kembali     Status     Denda
+-------------------------------------------------------------------------------------------
+4     AG-001  BK-003  Jaringan Kompu.. 20/11/2026  27/11/2026  -           Aktif          0
+5     AG-001  BK-002  Sistem Basis D.. 01/12/2026  08/12/2026  -           Aktif          0
+6     AG-001  BK-004  Matematika Dis.. 02/12/2026  09/12/2026  -           Aktif          0
+7     AG-002  BK-003  Jaringan Kompu.. 30/11/2026  07/12/2026  -           Aktif          0
+-------------------------------------------------------------------------------------------
+>> 4 transaksi.
+Nomor transaksi      : Tanggal (hh bb tttt) : >> Ditolak: transaksi nomor 3 sudah dikembalikan.
+
+==================================================
+           SISTEM PEMINJAMAN PERPUSTAKAAN
+                       SiPus
+==================================================
+1. Kelola Buku
+2. Kelola Anggota
+3. Daftar dan Urutkan Buku
+4. Pinjam Buku
+5. Kembalikan Buku
+6. Cari Buku
+7. Laporan Bulanan
+8. Total Denda dan Riwayat Transaksi
+9. Informasi Kelompok
+0. Keluar
+==================================================
+Masukkan pilihan: 
+-- Kembalikan Buku --
+
+TRANSAKSI AKTIF (kapasitas array 8)
+-------------------------------------------------------------------------------------------
+No.   ID Ang  Kode    Judul            Pinjam      Jatuh Tempo Kembali     Status     Denda
+-------------------------------------------------------------------------------------------
+4     AG-001  BK-003  Jaringan Kompu.. 20/11/2026  27/11/2026  -           Aktif          0
+5     AG-001  BK-002  Sistem Basis D.. 01/12/2026  08/12/2026  -           Aktif          0
+6     AG-001  BK-004  Matematika Dis.. 02/12/2026  09/12/2026  -           Aktif          0
+7     AG-002  BK-003  Jaringan Kompu.. 30/11/2026  07/12/2026  -           Aktif          0
+-------------------------------------------------------------------------------------------
+>> 4 transaksi.
+Nomor transaksi      : Tanggal (hh bb tttt) : >> Ditolak: transaksi nomor 99 tidak ditemukan.
+
+==================================================
+           SISTEM PEMINJAMAN PERPUSTAKAAN
+                       SiPus
+==================================================
+1. Kelola Buku
+2. Kelola Anggota
+3. Daftar dan Urutkan Buku
+4. Pinjam Buku
+5. Kembalikan Buku
+6. Cari Buku
+7. Laporan Bulanan
+8. Total Denda dan Riwayat Transaksi
+9. Informasi Kelompok
+0. Keluar
+==================================================
+Masukkan pilihan: 
+-- Kembalikan Buku --
+
+TRANSAKSI AKTIF (kapasitas array 8)
+-------------------------------------------------------------------------------------------
+No.   ID Ang  Kode    Judul            Pinjam      Jatuh Tempo Kembali     Status     Denda
+-------------------------------------------------------------------------------------------
+4     AG-001  BK-003  Jaringan Kompu.. 20/11/2026  27/11/2026  -           Aktif          0
+5     AG-001  BK-002  Sistem Basis D.. 01/12/2026  08/12/2026  -           Aktif          0
+6     AG-001  BK-004  Matematika Dis.. 02/12/2026  09/12/2026  -           Aktif          0
+7     AG-002  BK-003  Jaringan Kompu.. 30/11/2026  07/12/2026  -           Aktif          0
+-------------------------------------------------------------------------------------------
+>> 4 transaksi.
+Nomor transaksi      : Tanggal (hh bb tttt) : >> Ditolak: tanggal pengembalian sebelum tanggal pinjam (20/11/2026).
+
+==================================================
+           SISTEM PEMINJAMAN PERPUSTAKAAN
+                       SiPus
+==================================================
+1. Kelola Buku
+2. Kelola Anggota
+3. Daftar dan Urutkan Buku
+4. Pinjam Buku
+5. Kembalikan Buku
+6. Cari Buku
+7. Laporan Bulanan
+8. Total Denda dan Riwayat Transaksi
+9. Informasi Kelompok
+0. Keluar
+==================================================
+Masukkan pilihan: 
+-- Kembalikan Buku --
+
+TRANSAKSI AKTIF (kapasitas array 8)
+-------------------------------------------------------------------------------------------
+No.   ID Ang  Kode    Judul            Pinjam      Jatuh Tempo Kembali     Status     Denda
+-------------------------------------------------------------------------------------------
+4     AG-001  BK-003  Jaringan Kompu.. 20/11/2026  27/11/2026  -           Aktif          0
+5     AG-001  BK-002  Sistem Basis D.. 01/12/2026  08/12/2026  -           Aktif          0
+6     AG-001  BK-004  Matematika Dis.. 02/12/2026  09/12/2026  -           Aktif          0
+7     AG-002  BK-003  Jaringan Kompu.. 30/11/2026  07/12/2026  -           Aktif          0
+-------------------------------------------------------------------------------------------
+>> 4 transaksi.
+Nomor transaksi      : Tanggal (hh bb tttt) : >> Berhasil. Buku BK-003 dikembalikan oleh AG-001.
+>> Tanggal pinjam  : 20/11/2026
+>> Jatuh tempo     : 27/11/2026
+>> Lama pinjam     : 7 hari
+>> Keterlambatan   : 0 hari
+>> Denda           : Rp0
+
+==================================================
+           SISTEM PEMINJAMAN PERPUSTAKAAN
+                       SiPus
+==================================================
+1. Kelola Buku
+2. Kelola Anggota
+3. Daftar dan Urutkan Buku
+4. Pinjam Buku
+5. Kembalikan Buku
+6. Cari Buku
+7. Laporan Bulanan
+8. Total Denda dan Riwayat Transaksi
+9. Informasi Kelompok
+0. Keluar
+==================================================
+Masukkan pilihan: 
+----- Cari Buku -----
+1. Cari berdasarkan potongan judul
+2. Cari berdasarkan kode (binary search rekursif)
+3. Cari kode dan tampilkan jejak call stack
+0. Kembali
+Pilihan: Kata kunci judul : 
+HASIL PENCARIAN JUDUL "data"
+-----------------------------------------------------------------------------
+1   BK-002  Sistem Basis Data              Fathansyah        Basis Data     1
+2   BK-005  Algoritma dan Struktur Data    Rinaldi Munir     Pemrograman    2
+-----------------------------------------------------------------------------
+>> 2 buku ditemukan.
+
+----- Cari Buku -----
+1. Cari berdasarkan potongan judul
+2. Cari berdasarkan kode (binary search rekursif)
+3. Cari kode dan tampilkan jejak call stack
+0. Kembali
+Pilihan: Kata kunci judul : 
+HASIL PENCARIAN JUDUL "MATEMATIKA"
+-----------------------------------------------------------------------------
+1   BK-004  Matematika Diskrit             Rinaldi Munir     Matematika     2
+-----------------------------------------------------------------------------
+>> 1 buku ditemukan.
+
+----- Cari Buku -----
+1. Cari berdasarkan potongan judul
+2. Cari berdasarkan kode (binary search rekursif)
+3. Cari kode dan tampilkan jejak call stack
+0. Kembali
+Pilihan: Kata kunci judul : 
+HASIL PENCARIAN JUDUL "fisika"
+-----------------------------------------------------------------------------
+Tidak ada judul yang cocok.
+-----------------------------------------------------------------------------
+>> 0 buku ditemukan.
+
+----- Cari Buku -----
+1. Cari berdasarkan potongan judul
+2. Cari berdasarkan kode (binary search rekursif)
+3. Cari kode dan tampilkan jejak call stack
+0. Kembali
+Pilihan: Kode buku (BK-xxx): (Data buku diurutkan berdasarkan kode terlebih dahulu.)
+>> Ditemukan pada indeks 2:
+   Kode     : BK-003
+   Judul    : Jaringan Komputer
+   Penulis  : Andrew S. Tanenbaum
+   Kategori : Jaringan
+   Tahun    : 2011
+   Stok     : 1
+   Dipinjam : 2 kali
+
+----- Cari Buku -----
+1. Cari berdasarkan potongan judul
+2. Cari berdasarkan kode (binary search rekursif)
+3. Cari kode dan tampilkan jejak call stack
+0. Kembali
+Pilihan: Kode buku (BK-xxx): (Data buku diurutkan berdasarkan kode terlebih dahulu.)
+>> Buku BK-099 tidak ditemukan.
+
+----- Cari Buku -----
+1. Cari berdasarkan potongan judul
+2. Cari berdasarkan kode (binary search rekursif)
+3. Cari kode dan tampilkan jejak call stack
+0. Kembali
+Pilihan: Kode buku (BK-xxx): (Data buku diurutkan berdasarkan kode terlebih dahulu.)
+panggilan ke-1: kiri=0 kanan=4 tengah=2 (BK-003) -> BK-004 > BK-003, cari ke kanan
+  panggilan ke-2: kiri=3 kanan=4 tengah=3 (BK-004) -> DITEMUKAN, kembalikan 3
+kembali dari panggilan ke-1 dengan nilai 3
+>> Ditemukan pada indeks 3:
+   Kode     : BK-004
+   Judul    : Matematika Diskrit
+   Penulis  : Rinaldi Munir
+   Kategori : Matematika
+   Tahun    : 2016
+   Stok     : 2
+   Dipinjam : 1 kali
+
+----- Cari Buku -----
+1. Cari berdasarkan potongan judul
+2. Cari berdasarkan kode (binary search rekursif)
+3. Cari kode dan tampilkan jejak call stack
+0. Kembali
 Pilihan: 
-Terima kasih telah menggunakan SiPus.
+==================================================
+           SISTEM PEMINJAMAN PERPUSTAKAAN
+                       SiPus
+==================================================
+1. Kelola Buku
+2. Kelola Anggota
+3. Daftar dan Urutkan Buku
+4. Pinjam Buku
+5. Kembalikan Buku
+6. Cari Buku
+7. Laporan Bulanan
+8. Total Denda dan Riwayat Transaksi
+9. Informasi Kelompok
+0. Keluar
+==================================================
+Masukkan pilihan: 
+-- Laporan Rekap Peminjaman --
+Tahun rekap (0 = semua tahun):   [!] Tahun harus 0 atau 2000-2100.
+Tahun rekap (0 = semua tahun): 
+REKAP PEMINJAMAN 2026 (berdasarkan tanggal pinjam)
+--------------------------------------------------------------------
+Kategori      Jan Feb Mar Apr Mei Jun Jul Agu Sep Okt Nov Des  Total
+--------------------------------------------------------------------
+Pemrograman     0   0   0   0   0   0   0   0   0   1   1   0      2
+Basis Data      0   0   0   0   0   0   0   0   0   1   0   1      2
+Jaringan        0   0   0   0   0   0   0   0   0   0   2   0      2
+Matematika      0   0   0   0   0   0   0   0   0   0   0   1      1
+Umum            0   0   0   0   0   0   0   0   0   0   0   0      0
+--------------------------------------------------------------------
+Total           0   0   0   0   0   0   0   0   0   2   3   2      7
+--------------------------------------------------------------------
+>> Kategori terpopuler: Pemrograman, Basis Data, Jaringan (2 peminjaman)
+
+==================================================
+           SISTEM PEMINJAMAN PERPUSTAKAAN
+                       SiPus
+==================================================
+1. Kelola Buku
+2. Kelola Anggota
+3. Daftar dan Urutkan Buku
+4. Pinjam Buku
+5. Kembalikan Buku
+6. Cari Buku
+7. Laporan Bulanan
+8. Total Denda dan Riwayat Transaksi
+9. Informasi Kelompok
+0. Keluar
+==================================================
+Masukkan pilihan: 
+-- Laporan Rekap Peminjaman --
+Tahun rekap (0 = semua tahun): 
+REKAP PEMINJAMAN SEMUA TAHUN (berdasarkan tanggal pinjam)
+--------------------------------------------------------------------
+Kategori      Jan Feb Mar Apr Mei Jun Jul Agu Sep Okt Nov Des  Total
+--------------------------------------------------------------------
+Pemrograman     0   0   0   0   0   0   0   0   0   1   1   0      2
+Basis Data      0   0   0   0   0   0   0   0   0   1   0   1      2
+Jaringan        0   0   0   0   0   0   0   0   0   0   2   0      2
+Matematika      0   0   0   0   0   0   0   0   0   0   0   1      1
+Umum            0   0   0   0   0   0   0   0   0   0   0   0      0
+--------------------------------------------------------------------
+Total           0   0   0   0   0   0   0   0   0   2   3   2      7
+--------------------------------------------------------------------
+>> Kategori terpopuler: Pemrograman, Basis Data, Jaringan (2 peminjaman)
+
+==================================================
+           SISTEM PEMINJAMAN PERPUSTAKAAN
+                       SiPus
+==================================================
+1. Kelola Buku
+2. Kelola Anggota
+3. Daftar dan Urutkan Buku
+4. Pinjam Buku
+5. Kembalikan Buku
+6. Cari Buku
+7. Laporan Bulanan
+8. Total Denda dan Riwayat Transaksi
+9. Informasi Kelompok
+0. Keluar
+==================================================
+Masukkan pilihan: 
+----- Total Denda dan Riwayat Transaksi -----
+1. Total denda seluruh transaksi (rekursif)
+2. Riwayat transaksi anggota (rekursif)
+3. Transaksi aktif
+4. Transaksi selesai
+5. Semua transaksi
+0. Kembali
+Pilihan: >> Total denda 7 transaksi: Rp21000
+
+----- Total Denda dan Riwayat Transaksi -----
+1. Total denda seluruh transaksi (rekursif)
+2. Riwayat transaksi anggota (rekursif)
+3. Transaksi aktif
+4. Transaksi selesai
+5. Semua transaksi
+0. Kembali
+Pilihan: ID anggota (AG-xxx): 
+RIWAYAT TRANSAKSI AG-001 - Made Arya Wiguna (Teknologi Informasi)
+-------------------------------------------------------------------------------------------
+1     AG-001  BK-001  Dasar Pemrogra.. 05/10/2026  12/10/2026  10/10/2026  Selesai        0
+4     AG-001  BK-003  Jaringan Kompu.. 20/11/2026  27/11/2026  27/11/2026  Selesai        0
+5     AG-001  BK-002  Sistem Basis D.. 01/12/2026  08/12/2026  -           Aktif          0
+6     AG-001  BK-004  Matematika Dis.. 02/12/2026  09/12/2026  -           Aktif          0
+-------------------------------------------------------------------------------------------
+>> 4 transaksi, 2 buku masih dipinjam.
+
+----- Total Denda dan Riwayat Transaksi -----
+1. Total denda seluruh transaksi (rekursif)
+2. Riwayat transaksi anggota (rekursif)
+3. Transaksi aktif
+4. Transaksi selesai
+5. Semua transaksi
+0. Kembali
+Pilihan: ID anggota (AG-xxx): 
+RIWAYAT TRANSAKSI AG-004 - Wayan Darma (Teknologi Informasi)
+-------------------------------------------------------------------------------------------
+Anggota belum memiliki transaksi.
+-------------------------------------------------------------------------------------------
+>> 0 transaksi, 0 buku masih dipinjam.
+
+----- Total Denda dan Riwayat Transaksi -----
+1. Total denda seluruh transaksi (rekursif)
+2. Riwayat transaksi anggota (rekursif)
+3. Transaksi aktif
+4. Transaksi selesai
+5. Semua transaksi
+0. Kembali
+Pilihan: ID anggota (AG-xxx): >> Anggota AG-099 tidak terdaftar.
+
+----- Total Denda dan Riwayat Transaksi -----
+1. Total denda seluruh transaksi (rekursif)
+2. Riwayat transaksi anggota (rekursif)
+3. Transaksi aktif
+4. Transaksi selesai
+5. Semua transaksi
+0. Kembali
+Pilihan: 
+TRANSAKSI AKTIF (kapasitas array 8)
+-------------------------------------------------------------------------------------------
+No.   ID Ang  Kode    Judul            Pinjam      Jatuh Tempo Kembali     Status     Denda
+-------------------------------------------------------------------------------------------
+5     AG-001  BK-002  Sistem Basis D.. 01/12/2026  08/12/2026  -           Aktif          0
+6     AG-001  BK-004  Matematika Dis.. 02/12/2026  09/12/2026  -           Aktif          0
+7     AG-002  BK-003  Jaringan Kompu.. 30/11/2026  07/12/2026  -           Aktif          0
+-------------------------------------------------------------------------------------------
+>> 3 transaksi.
+
+----- Total Denda dan Riwayat Transaksi -----
+1. Total denda seluruh transaksi (rekursif)
+2. Riwayat transaksi anggota (rekursif)
+3. Transaksi aktif
+4. Transaksi selesai
+5. Semua transaksi
+0. Kembali
+Pilihan: 
+TRANSAKSI SELESAI (kapasitas array 8)
+-------------------------------------------------------------------------------------------
+No.   ID Ang  Kode    Judul            Pinjam      Jatuh Tempo Kembali     Status     Denda
+-------------------------------------------------------------------------------------------
+1     AG-001  BK-001  Dasar Pemrogra.. 05/10/2026  12/10/2026  10/10/2026  Selesai        0
+2     AG-002  BK-002  Sistem Basis D.. 12/10/2026  19/10/2026  25/10/2026  Selesai     6000
+3     AG-003  BK-001  Dasar Pemrogra.. 03/11/2026  10/11/2026  25/11/2026  Selesai    15000
+4     AG-001  BK-003  Jaringan Kompu.. 20/11/2026  27/11/2026  27/11/2026  Selesai        0
+-------------------------------------------------------------------------------------------
+>> 4 transaksi.
+
+----- Total Denda dan Riwayat Transaksi -----
+1. Total denda seluruh transaksi (rekursif)
+2. Riwayat transaksi anggota (rekursif)
+3. Transaksi aktif
+4. Transaksi selesai
+5. Semua transaksi
+0. Kembali
+Pilihan: 
+SEMUA TRANSAKSI (kapasitas array 8)
+-------------------------------------------------------------------------------------------
+No.   ID Ang  Kode    Judul            Pinjam      Jatuh Tempo Kembali     Status     Denda
+-------------------------------------------------------------------------------------------
+1     AG-001  BK-001  Dasar Pemrogra.. 05/10/2026  12/10/2026  10/10/2026  Selesai        0
+2     AG-002  BK-002  Sistem Basis D.. 12/10/2026  19/10/2026  25/10/2026  Selesai     6000
+3     AG-003  BK-001  Dasar Pemrogra.. 03/11/2026  10/11/2026  25/11/2026  Selesai    15000
+4     AG-001  BK-003  Jaringan Kompu.. 20/11/2026  27/11/2026  27/11/2026  Selesai        0
+5     AG-001  BK-002  Sistem Basis D.. 01/12/2026  08/12/2026  -           Aktif          0
+6     AG-001  BK-004  Matematika Dis.. 02/12/2026  09/12/2026  -           Aktif          0
+7     AG-002  BK-003  Jaringan Kompu.. 30/11/2026  07/12/2026  -           Aktif          0
+-------------------------------------------------------------------------------------------
+>> 7 transaksi.
+
+----- Total Denda dan Riwayat Transaksi -----
+1. Total denda seluruh transaksi (rekursif)
+2. Riwayat transaksi anggota (rekursif)
+3. Transaksi aktif
+4. Transaksi selesai
+5. Semua transaksi
+0. Kembali
+Pilihan: 
+==================================================
+           SISTEM PEMINJAMAN PERPUSTAKAAN
+                       SiPus
+==================================================
+1. Kelola Buku
+2. Kelola Anggota
+3. Daftar dan Urutkan Buku
+4. Pinjam Buku
+5. Kembalikan Buku
+6. Cari Buku
+7. Laporan Bulanan
+8. Total Denda dan Riwayat Transaksi
+9. Informasi Kelompok
+0. Keluar
+==================================================
+Masukkan pilihan: ==================================================
+          SISTEM PEMINJAMAN PERPUSTAKAAN
+                      SiPus
+                   KELOMPOK 06
+==================================================
+Pemrograman dan Struktur Data - Teknologi Informasi
+Fakultas Teknik, Universitas Udayana - 2026
+A: Ni Nyoman Giri Putri Kasidi Amurwa Bumi (260530911150)
+B: Kadek Puspa Sari Nitisara Swarananda   (260530911033)
+==================================================
+
+==================================================
+           SISTEM PEMINJAMAN PERPUSTAKAAN
+                       SiPus
+==================================================
+1. Kelola Buku
+2. Kelola Anggota
+3. Daftar dan Urutkan Buku
+4. Pinjam Buku
+5. Kembalikan Buku
+6. Cari Buku
+7. Laporan Bulanan
+8. Total Denda dan Riwayat Transaksi
+9. Informasi Kelompok
+0. Keluar
+==================================================
+Masukkan pilihan: 
+Data tersimpan. Terima kasih telah menggunakan SiPus.

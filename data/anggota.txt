@@ -1,0 +1,4 @@
+# SiPus anggota: id|nama|prodi|sedangPinjam
+AG-001|Made Arya Wiguna|Teknologi Informasi|1
+AG-002|Putu Sinta Dewi|Teknik Elektro|0
+AG-003|Komang Adi Saputra|Teknik Sipil|1

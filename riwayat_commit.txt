@@ -1,0 +1,15 @@
+RIWAYAT COMMIT REPOSITORI SiPus - KELOMPOK 06
+Repositori : https://github.com/Putrikasidi/Kelompok-06
+Diambil    : 2026-11-25 dengan perintah:
+  git log --all --pretty=format:"%h | %an | %ad | %s" --date=format:"%Y-%m-%d %H:%M"
+
+Hash    | Penulis     | Tanggal          | Pesan
+--------+-------------+------------------+---------------------------
+f04e554 | Putrikasidi | 2026-11-24 08:21 | Initial commit Kelompok 06
+
+CATATAN
+- Daftar di atas adalah isi riwayat Git yang benar-benar ada saat berkas
+  ini dibuat (1 commit). Tidak ada commit yang ditambahkan atau dikarang.
+- Setelah kedua anggota melakukan commit atas pekerjaan masing-masing,
+  perbarui berkas ini dari folder utama repositori dengan:
+    git log --all --pretty=format:"%h | %an | %ad | %s" --date=format:"%Y-%m-%d %H:%M" > riwayat_commit.txt

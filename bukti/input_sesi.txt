@@ -1,108 +1,135 @@
+abc
+
+15
 1
-1
-BK-001
-Pemrograman C++ Dasar
-Abdul Kadir
-1
-2021
-3
-1
-BK-002
-Struktur Data dan Algoritma
-Rinaldi Munir
-1
-2020
-2
-1
-BK-003
-Sistem Basis Data
-Fathansyah
-2
-2018
 4
-1
-BK-004
-Jaringan Komputer
-Andrew S. Tanenbaum
-3
-2011
-1
-1
-bk-005
-Matematika Diskrit
-Rinaldi Munir
-4
-2016
-5
-1
-BK-001
 1
 BK5
-BK-006
-Kalkulus
-Purcell
+bk-005
 
+Algoritma dan Struktur Data
+Rinaldi|Munir
+Rinaldi Munir
 9
-abc
-4
-20x6
-2016
--2
+1
+3000
+2020
+-1
 2
-4
+1
+BK-001
 2
 BK-004
 
-Andrew Tanenbaum
-5
+
+4
 
 3
 3
-BK-003
+BK-001
+3
+BK-004
+x
 t
-3
-BK-003
-y
-3
-BK-099
-4
 0
 2
-1
-AG-001
-Ni Nyoman Giri Putri Kasidi Amurwa Bumi
-Teknologi Informasi
-1
-AG-002
-Kadek Puspa Sari Nitisara Swarananda
-Teknologi Informasi
-1
-AG-003
-I Made Wirawan
-Teknik Elektro
 1
 AG-004
-Luh Ayu Saraswati
-Teknik Sipil
+Wayan Darma
+Teknologi Informasi
 1
-ag-005
-Komang Adi Putra
+AG-005
+Ketut Sari
 Arsitektur
 1
-AG-002
-1
-A-06
-AG-006
-   
-Putu Eka
-Teknik Mesin
+AG-1
+AG-001
 2
-AG-003
-I Made Wirawan Putra
+AG-002
 
+Teknik Komputer
 3
 0
 3
+1
+2
+3
 4
+0
+4
+AG-001
+BK-002
+1 12 2026
+4
+AG-001
+BK-004
+2/12/2026
+4
+AG-001
+BK-005
+3 12 2026
+4
+AG-009
+BK-005
+3 12 2026
+4
+AG-002
+BK-099
+3 12 2026
+4
+AG-002
+BK-003
+31 2 2026
+30-11-2026
+4
+AG-003
+BK-003
+1 12 2026
+5
+3
+25 11 2026
+5
+3
+26 11 2026
+5
+99
+26 11 2026
+5
+4
+1 11 2026
+5
+4
+27 11 2026
+6
+1
+data
+1
+MATEMATIKA
+1
+fisika
+2
+BK-003
+2
+BK-099
+3
+BK-004
+0
 7
+1999
+2026
+7
+0
+8
+1
+2
+AG-001
+2
+AG-004
+2
+AG-099
+3
+4
+5
+0
+9
 0

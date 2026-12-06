@@ -1,0 +1,17 @@
+$ g++ -std=c++17 -Wall -g -fsanitize=address -fno-omit-frame-pointer main.cpp buku.cpp anggota.cpp transaksi.cpp laporan.cpp penyimpanan.cpp -o sipus_asan
+$ ./sipus_asan < input_sesi.txt > output_sesi.txt
+(kode keluar 0; sesi mencakup menu 1-9 dan 0, termasuk masukan salah)
+
+=== Keluaran stderr AddressSanitizer (LeakSanitizer aktif, detect_leaks=1) ===
+(kosong - tidak ada laporan kesalahan memori maupun kebocoran)
+
+=== Sesi lanjutan: membuka ulang program (data dimuat dari berkas) ===
+Folder data: data/
+>> Data dimuat: 5 buku, 5 anggota, 7 transaksi.
+Pilihan: >> Total denda 7 transaksi: Rp21000
+(kode keluar 0, stderr ASan kosong)
+
+=== Sesi lanjutan: masukan langsung berakhir (EOF) ===
+Masukkan pilihan: 
+Data tersimpan. Terima kasih telah menggunakan SiPus.
+(kode keluar 0, stderr ASan kosong)
