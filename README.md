@@ -34,7 +34,8 @@ Kelompok-06/
 ├── kode/               sipus.h, main.cpp, buku.cpp, anggota.cpp, transaksi.cpp,
 │                       laporan.cpp, penyimpanan.cpp, uji.cpp, README.txt
 ├── data/               buku.txt, anggota.txt, transaksi.txt (data contoh)
-├── bukti/              hasil uji, ASan, Valgrind, sesi seluruh menu (+ milestone2/)
+├── bukti/              hasil uji, ASan, Valgrind, sesi seluruh menu,
+│                       screenshot/ (12 tangkapan layar Windows) (+ milestone2/)
 ├── dokumen/            panduan pemahaman, tanya jawab, checklist, panduan GitHub
 ├── Laporan-Kelompok06.docx / .pdf
 ├── TB-PSD-Kelompok06-Milestone1-2.pdf
@@ -65,7 +66,7 @@ valgrind --leak-check=full ./uji
 valgrind --leak-check=full ./sipus < ../bukti/input_sesi.txt
 ```
 
-Hasil aktual (25-11-2026, g++ 13.3.0): 92/92 kasus lulus; ASan tanpa laporan; Valgrind `0 errors`, `All heap blocks were freed` untuk `uji` (284 alokasi) dan sesi seluruh menu `sipus` (670 alokasi). Lihat folder `bukti/`.
+Hasil aktual (25-11-2026, g++ 13.3.0): 92/92 kasus lulus; ASan tanpa laporan; Valgrind `0 errors`, `All heap blocks were freed` untuk `uji` (284 alokasi) dan sesi seluruh menu `sipus` (670 alokasi). Diulang 06-12-2026 di Ubuntu WSL pada laptop kelompok (g++ 15.2.0): ASan `uji_asan` 92/92 lulus, kode keluar 0, tanpa laporan galat (`bukti/asan_wsl_awal.png`, `bukti/asan_wsl_akhir.png`). Lihat folder `bukti/`.
 
 ## Penyimpanan data
 
